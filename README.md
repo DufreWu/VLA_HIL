@@ -1,11 +1,31 @@
 # Franka VLA-HIL: Isaac Sim 6.0 + SmolVLA + Jetson Orin NX 16GB
 
-Hardware-in-the-loop evaluation of a SmolVLA policy for Franka Panda grasping and
-pushing: demonstrations are collected in Isaac Sim 6.0, the policy is fine-tuned with
-LeRobot 0.4.3, and inference runs either on a GPU server or on a Jetson Orin NX over
-HTTP. Run all commands from the project root. Evaluation details are in
-[simulator/README.md](simulator/README.md).
+Hardware-in-the-loop (HIL) evaluation of Vision-Language-Action (VLA) 
+policies using Franka Panda, Isaac Sim 6.0, SmolVLA, and NVIDIA 
+Jetson Orin NX 16GB.
 
+The framework supports grasping and pushing tasks. Demonstrations are 
+collected in Isaac Sim 6.0, and SmolVLA policies are fine-tuned using 
+LeRobot 0.4.3. Policy inference can be performed on either a GPU server 
+or a Jetson Orin NX via HTTP.
+
+**Paper:** [VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms](https://arxiv.org/abs/2612.13613)
+
+Run all commands from the project root. For detailed evaluation 
+instructions, see [simulator/README.md](simulator/README.md).
+
+## Citation
+
+If you find this work useful in your research, please cite:
+
+```bibtex
+@article{wu2026vla,
+  title   = {VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms},
+  author  = {Wu, Chen and Nourian, Amirhossein and Wei, Yubai and Haghbayan, Hashem},
+  journal = {arXiv preprint arXiv:2612.13613},
+  year    = {2026}
+}
+```
 ## Files
 
 | Stage | File | Purpose |
